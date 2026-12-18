@@ -58492,7 +58492,7 @@ async function installDartSass(version, token = '') {
         : undefined;
     const name = getDartSassAssetName(version, process.platform, process.arch, header === null || header === void 0 ? void 0 : header.glibcVersionRuntime);
     const headers = {
-        'User-Agent': 'peaceiris/actions-hugo',
+        'User-Agent': 'step-security/actions-hugo',
         Accept: 'application/vnd.github+json'
     };
     if (token) {

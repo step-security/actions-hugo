@@ -68,7 +68,7 @@ export async function installDartSass(version: string, token = ''): Promise<void
     header?.glibcVersionRuntime
   );
   const headers: Record<string, string> = {
-    'User-Agent': 'peaceiris/actions-hugo',
+    'User-Agent': 'step-security/actions-hugo',
     Accept: 'application/vnd.github+json'
   };
   if (token) {
