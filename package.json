@@ -1,10 +1,13 @@
 {
-  "name": "actions-hugo",
-  "version": "3.2.1",
+  "name": "@step-security/actions-hugo",
+  "private": true,
+  "author": "step-security",
+  "publisher": "step-security",
+  "version": "3.3.0",
   "description": "GitHub Actions for Hugo",
   "main": "dist/index.js",
   "engines": {
-    "node": ">=24.15.0",
+    "node": ">=24",
     "npm": ">=11.12.1"
   },
   "scripts": {
@@ -48,7 +51,7 @@
     "@actions/exec": "3.0.0",
     "@actions/io": "3.0.2",
     "@actions/tool-cache": "4.0.0",
-    "axios": "^1.18.1",
+    "axios": "^1.22.0",
     "node-fetch": "3.3.2"
   },
   "devDependencies": {
@@ -61,7 +64,6 @@
     "eslint-plugin-jest": "29.15.2",
     "jest": "30.4.2",
     "jest-circus": "30.4.2",
-    "lint-staged": "17.0.4",
     "nock": "14.0.15",
     "prettier": "3.8.3",
     "standard-version": "9.5.0",
