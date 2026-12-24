@@ -1,0 +1,27 @@
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "abhedya 2026-12-24: minimatch@10.2.6 minimatch is not among the 42 packages in the source map of action.yml runs.main/pre/post (rebuilt with a source map (ncc, npm run build); the rebuild without it is identical to the committed bundle)"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "abhedya 2026-12-24: minimatch@10.2.6 minimatch is not among the 42 packages in the source map of action.yml runs.main/pre/post (rebuilt with a source map (ncc, npm run build); the rebuild without it is identical to the committed bundle)"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "abhedya 2026-12-24: minimatch@10.2.6 minimatch is not among the 42 packages in the source map of action.yml runs.main/pre/post (rebuilt with a source map (ncc, npm run build); the rebuild without it is identical to the committed bundle)"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "abhedya 2026-12-24: minimatch@10.2.6 minimatch is not among the 42 packages in the source map of action.yml runs.main/pre/post (rebuilt with a source map (ncc, npm run build); the rebuild without it is identical to the committed bundle)"
+
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+reason = "abhedya 2026-12-24: glob@10.5.0 glob is not among the 42 packages in the source map of action.yml runs.main/pre/post (rebuilt with a source map (ncc, npm run build); the rebuild without it is identical to the committed bundle)"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "abhedya 2026-12-24: minimatch@9.0.9 minimatch is not among the 42 packages in the source map of action.yml runs.main/pre/post (rebuilt with a source map (ncc, npm run build); the rebuild without it is identical to the committed bundle)"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "abhedya 2026-12-24: minimatch@9.0.9 minimatch is not among the 42 packages in the source map of action.yml runs.main/pre/post (rebuilt with a source map (ncc, npm run build); the rebuild without it is identical to the committed bundle)"
